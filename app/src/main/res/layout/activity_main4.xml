@@ -8,4 +8,50 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity4">
 
-  </androidx.constraintlayout.widget.ConstraintLayout>
+  <Button
+      android:id="@+id/form2"
+      android:layout_width="216dp"
+      android:layout_height="92dp"
+      android:text="Переход на 2 форму"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintHorizontal_bias="0.082"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintVertical_bias="0.339" />
+
+  <Button
+      android:id="@+id/form1"
+      android:layout_width="213dp"
+      android:layout_height="66dp"
+      android:text="Переход на 1 форму"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintHorizontal_bias="0.858"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintVertical_bias="0.13" />
+
+  <Button
+      android:id="@+id/form4"
+      android:layout_width="276dp"
+      android:layout_height="76dp"
+      android:text="Переход на 5 форму"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintHorizontal_bias="0.118"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintVertical_bias="0.859" />
+
+  <Button
+      android:id="@+id/form3"
+      android:layout_width="251dp"
+      android:layout_height="92dp"
+      android:layout_marginEnd="16dp"
+      android:text="Переход на 3 форму"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintVertical_bias="0.594" />
+</androidx.constraintlayout.widget.ConstraintLayout>
