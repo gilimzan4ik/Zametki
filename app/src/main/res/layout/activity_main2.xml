@@ -5,22 +5,22 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/welkom"
-    android:transitionGroup="false"
-    tools:context=".MainActivity2">
+    android:background="@drawable/go"
+    tools:context=".MainActivity2" >
 
     <Button
-        android:id="@+id/first"
-        android:layout_width="202dp"
-        android:layout_height="83dp"
-        android:drawableTint="#852323"
-        android:text="Продолжить"
-        android:textAlignment="inherit"
-        android:textColorHighlight="#7A4949"
-        android:textColorLink="#40403A3A"
+        android:id="@+id/nextes"
+        android:layout_width="358dp"
+        android:layout_height="60dp"
+        android:backgroundTint="#00000000"
+        android:textColorLink="#00000000"
+        app:iconTint="#000000"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.542"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.93" />
+        app:layout_constraintVertical_bias="0.951"
+        app:rippleColor="#00000000"
+        app:secondaryIconTint="#00000000" />
 </androidx.constraintlayout.widget.ConstraintLayout>
